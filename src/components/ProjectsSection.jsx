@@ -9,6 +9,8 @@ const projects = [
     tech: ['React', 'Node.js', 'Express', 'MongoDB', 'WebRTC', 'Socket.IO'],
     icon: Video,
     gradient: 'from-blue-500/20 to-cyan-500/20',
+    live: 'https://talkify-1-p3j2.onrender.com/',
+    github: 'https://github.com/Dhara-vadgama/Talkify'
   },
   {
     title: 'WanderHive',
@@ -17,6 +19,8 @@ const projects = [
     tech: ['HTML', 'CSS', 'JavaScript', 'EJS', 'Node.js', 'MongoDB', 'Mapbox'],
     icon: MapPin,
     gradient: 'from-green-500/20 to-emerald-500/20',
+    live: 'https://wanderhive-kdx4.onrender.com/listings',
+    github: 'https://github.com/Dhara-vadgama/WanderHive'
   },
   {
     title: 'Weather Now',
@@ -25,6 +29,8 @@ const projects = [
     tech: ['React.js', 'OpenWeather API', 'Material UI'],
     icon: CloudIcon,
     gradient: 'from-purple-500/20 to-pink-500/20',
+    live: 'https://wheather-now-eight.vercel.app/',
+    github: 'https://github.com/Dhara-vadgama/WheatherNow'
   },
 ];
 
@@ -56,14 +62,26 @@ export default function ProjectsSection() {
                         <span key={t} className="tech-badge">{t}</span>
                       ))}
                     </div>
-                    <div className="flex gap-3">
-                      <a href="#" className="btn-primary text-sm py-2 px-4 flex items-center gap-2">
-                        <ExternalLink size={14} /> Live Demo
-                      </a>
-                      <a href="#" className="btn-outline-glow text-sm py-2 px-4 flex items-center gap-2">
-                        <Github size={14} /> GitHub
-                      </a>
-                    </div>
+                
+                       <div className="flex gap-3">
+                        <a 
+                          href={project.live} 
+                          target="_blank" 
+                          rel="noopener noreferrer"
+                          className="btn-primary text-sm py-2 px-4 flex items-center gap-2"
+                        >
+                          <ExternalLink size={14} /> Live Demo
+                        </a>
+                      
+                        <a 
+                          href={project.github} 
+                          target="_blank" 
+                          rel="noopener noreferrer"
+                          className="btn-outline-glow text-sm py-2 px-4 flex items-center gap-2"
+                        >
+                          <Github size={14} /> GitHub
+                        </a>
+                      </div>
                   </div>
                 </div>
               </div>
