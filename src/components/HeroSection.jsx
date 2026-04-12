@@ -42,7 +42,7 @@ export default function HeroSection() {
               <a href="#projects" className="btn-primary flex items-center gap-2">
                 <Rocket size={18} /> View Projects
               </a>
-              <a href="/Dhara_resume.docx" download className="btn-outline-glow flex items-center gap-2">
+              <a href="/Dhara_resume.pdf" download className="btn-outline-glow flex items-center gap-2">
                 <Download size={18} /> Download Resume
               </a>
               <a href="#contact" className="btn-outline-glow flex items-center gap-2">
